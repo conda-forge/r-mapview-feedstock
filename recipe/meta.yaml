@@ -3,7 +3,7 @@
 
 package:
   name: r-mapview
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 61c44b7bcf2692a6d24015f0ddb98d20df307460a577cca1754c7c9447483069
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   script: R CMD INSTALL --build .
   rpaths:
